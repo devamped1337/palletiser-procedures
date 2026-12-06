@@ -1,0 +1,10 @@
+{
+  "name": "Palletiser How-To",
+  "short_name": "Palletiser",
+  "description": "Common palletiser jobs for new operators — Line 2 & Line 3",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "lang": "en"
+}
